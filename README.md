@@ -68,7 +68,7 @@ pip install PySide2
 
 ### 3. Clone & Run
 ```bash
-git clone https://github.com/vikrant-project/UDP-Pulse-Monitor
+git clone https://github.com/vikrantproject/UDP-Pulse-Monitor
 cd UDP-Pulse-Monitor
 python3 udp_monitor.py
 ```
